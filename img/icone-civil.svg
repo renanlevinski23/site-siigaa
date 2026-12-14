@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#1a3595" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- prédio -->
+  <rect x="14" y="38" width="34" height="46" fill="#b2c3df"/>
+  <path d="M22 47h6M34 47h6M22 57h6M34 57h6M22 67h6M34 67h6"/>
+  <path d="M27 84V75h8v9"/>
+  <!-- grua -->
+  <path d="M60 84V20M68 84V20"/>
+  <path d="M60 80l8-8-8-8 8-8-8-8 8-8-8-8 8-8-8-8" stroke-width="2"/>
+  <path d="M56 84h16"/>
+  <path d="M36 20h54M36 26h32" />
+  <path d="M40 20l4 6M48 20l4 6M56 20l4 6" stroke-width="2"/>
+  <path d="M64 10v10M64 10L36 20M64 10l26 10"/>
+  <path d="M84 20v14"/>
+  <rect x="79.5" y="34" width="9" height="8" fill="#b2c3df"/>
+  <path d="M8 84h84"/>
+</svg>

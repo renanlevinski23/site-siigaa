@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#1a3595" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- prancheta -->
+  <rect x="16" y="14" width="50" height="68" rx="3" fill="#fff"/>
+  <rect x="30" y="9" width="22" height="10" rx="2" fill="#b2c3df"/>
+  <!-- barras -->
+  <rect x="25" y="56" width="8" height="16" fill="#b2c3df"/>
+  <rect x="37" y="46" width="8" height="26" fill="#b2c3df"/>
+  <rect x="49" y="36" width="8" height="36" fill="#b2c3df"/>
+  <path d="M24 44l12-10 9 6 12-12"/>
+  <path d="M51 28h6v6"/>
+  <!-- lupa (estudo de viabilidade) -->
+  <circle cx="70" cy="62" r="12" fill="#fff"/>
+  <circle cx="70" cy="62" r="6" fill="#b2c3df" stroke-width="2"/>
+  <path d="M79 71l9 9" stroke-width="4"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#1a3595" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- prancha com planta baixa -->
+  <rect x="10" y="18" width="62" height="56" fill="#b2c3df"/>
+  <path d="M18 26h46v40H18z" fill="#fff" stroke-width="2.5"/>
+  <path d="M38 26v16h-8M18 46h20v20M38 54h26M50 46v8" stroke-width="2.5"/>
+  <!-- compasso -->
+  <circle cx="74" cy="22" r="4" fill="#fff"/>
+  <path d="M72 26L60 84M76 26l12 50"/>
+  <path d="M64 62c6 4 15 4 21 0" stroke-width="2.5"/>
+  <!-- régua/escala -->
+  <path d="M10 84h40" />
+  <path d="M14 84v-4M22 84v-4M30 84v-4M38 84v-4M46 84v-4" stroke-width="2"/>
+</svg>
